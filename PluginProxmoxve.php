@@ -387,7 +387,7 @@ class PluginProxmoxve extends ServerPlugin
                 sleep(15);
                 $userPackage->setCustomField('IP Address', $FinalIPAssign);
                 $userPackage->setCustomField('Username', "root");
-                $userPackage->setCustomField('Password', $password);
+                $userPackage->setPassword($password);
                 $this->api->start_vm($args['package']['variables']['type'], $args['package']['variables']['node'], $vmId);
             }
         }
